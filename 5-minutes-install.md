@@ -30,7 +30,7 @@ git submodule init
 git submodule update
 ```
 
-In Android Studio select "Import project (Eclipse ADT, Gradle, etc.)" and browse the "Android-SDK" folder.
+In Android Studio select `Import project (Eclipse ADT, Gradle, etc.)` and browse the `Android-SDK` folder.
 
 ### In Eclipse
 
