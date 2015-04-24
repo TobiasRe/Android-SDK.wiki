@@ -52,11 +52,12 @@ Run the demo module.
 
 ![alt text](https://raw.githubusercontent.com/TobiasRe/Android-SDK/master/5-minutes-install/as-import5.png "Run the demo module.")
 
-# Step 2: Create the App Project
+# Step 2: Create your custom App Project
 
-The easiest way to create an app is by copying the existing Demo module.
+The easiest way to create an app is by copying the existing Demo module folder:
 
-# Step 3: Configure the App
+
+# Step 3: Configure your App
 
 ## Replace icon files
 
