@@ -54,9 +54,15 @@ Run the demo module.
 
 # Step 2: Create your custom App
 
-In Android Studio create a new module: `File -> New Module`
+Now that the Demo App is running you are ready to create your own App with SchedJoules integration.
+The easiest way is to create a new Android Module and copy the needed resources from the Demo Module.
 
-Choose a module name for your custom app and select a matching template.
+## Create new Module
+
+In Android Studio create a new Module: `File -> New Module`
+Choose a Module name for your custom App and select a matching template.
+
+## Copy files
 
 From the demo app copy following files to your module:
 * authenticator.xml
@@ -64,17 +70,21 @@ From the demo app copy following files to your module:
 * schedjoules_constants.xml
 * schedjoules_sdk.xml
 * SecretProvider.java
-* AndroidManifest.xml and update the package name in the manifest
-
-
-
+* AndroidManifest.xml
 
 
 # Step 3: Configure your App
 
-## Replace icon files
+After you created your App Module you need to configure a few things in order to get the SchedJoules functionality running.
 
-Ensure that you replace all `ic_launcher.png` files in all `drawable-*` directories and the `miniicon.png` in `drawable`. If you choose a different file name for the icons, don't forget to update `res/xml/authenticator.xml` and your `AndroidManifest.xml`.
+## Set package name
+
+Open the copied AndroidManifest.xml file and set your package name.
+For example from `com.schedjoules.demo`to `com.yourcompany.customapp`
+
+## Update SecretProvider
+
+Open the SecretProvider.java file and set your `LICENSE_KEY`and `API_TOKEN`
 
 # Congratulations
 
@@ -83,5 +93,4 @@ Congratulations, your SchedJoules calendar store app is now ready to run. Before
 
 * properly obfuscate API Token and Play Store license key. These keys should not appear in plain text in your final build, so ensure you obfuscate them properly. Consider to use [DexGuard](http://www.saikoa.com/dexguard)
 * upload In-App Products
-
 
