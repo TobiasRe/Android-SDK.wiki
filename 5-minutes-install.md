@@ -50,6 +50,8 @@ If Android Studio ask to change the language level, allow it.
 
 Run the demo module.
 
+![alt text](https://raw.githubusercontent.com/TobiasRe/Android-SDK/master/5-minutes-install/as-import5.png "Run the demo module.")
+
 # Step 2: Create the App Project
 
 The easiest way to create an app is by copying the existing Demo module.
