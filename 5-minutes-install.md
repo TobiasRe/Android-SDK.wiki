@@ -48,7 +48,7 @@ If Android Studio ask to change the language level, allow it.
 
 ![alt text](https://raw.githubusercontent.com/TobiasRe/Android-SDK/master/5-minutes-install/as-import4.png "Allow to change language level.")
 
-Run the demo module.
+Run the demo module. 
 
 ![alt text](https://raw.githubusercontent.com/TobiasRe/Android-SDK/master/5-minutes-install/as-import5.png "Run the demo module.")
 
