@@ -30,49 +30,29 @@ git submodule init
 git submodule update
 ```
 
-In Android Studio select `Import project (Eclipse ADT, Gradle, etc.)` and browse the `Android-SDK` folder.
+# Step 2: Android Studio import
 
-### In Eclipse
+In Android Studio select `Import project (Eclipse ADT, Gradle, etc.)`:
 
-Open Git view and choose to clone an existing repository
+![alt text](https://raw.githubusercontent.com/TobiasRe/Android-SDK/master/5-minutes-install/as-import1.png "In Android Studio select Import project.")
 
-![alt text](https://raw.githubusercontent.com/schedjoules/Android-SDK/master/5-minutes-install/import1.png "Open Git View and choose to clone an existing repository")
+Browse the SchedJoules `Android-SDK` folder and import. 
 
-Enter (or copy & paste: `https://github.com/schedjoules/Android-SDK.git`) the location of the SchedJoules Android SDK
+![alt text](https://raw.githubusercontent.com/TobiasRe/Android-SDK/master/5-minutes-install/as-import2.png "Browse the SchedJoules Android-SDK folder.")
 
-![alt text](https://raw.githubusercontent.com/schedjoules/Android-SDK/master/5-minutes-install/import2.png "Enter the location of the SchedJoules Android SDK")
+Allow Gradle to configure the project settings:
 
-Hit "Next"
+![alt text](https://raw.githubusercontent.com/TobiasRe/Android-SDK/master/5-minutes-install/as-import3.png "Allow Gradle to configure the project settings.")
 
-![alt text](https://raw.githubusercontent.com/schedjoules/Android-SDK/master/5-minutes-install/import3.png "Hit next")
+If Android Studio ask to change the language level, allow it.
 
-Finish, but don't forget to clone submodules as well.
+![alt text](https://raw.githubusercontent.com/TobiasRe/Android-SDK/master/5-minutes-install/as-import4.png "Allow to change language level.")
 
-![alt text](https://raw.githubusercontent.com/schedjoules/Android-SDK/master/5-minutes-install/import4_h.png "Finish, but don't forget to clone submodules as well")
-
-Import projects from this repository.
-
-![alt text](https://raw.githubusercontent.com/schedjoules/Android-SDK/master/5-minutes-install/import5.png "Import projects from this repository.")
-
-...
-
-![alt text](https://raw.githubusercontent.com/schedjoules/Android-SDK/master/5-minutes-install/import6.png)
-
-Select the projects `color-picker` and `SchedJoules-SDK`, you won't need the other projects.
-
-![alt text](https://raw.githubusercontent.com/schedjoules/Android-SDK/master/5-minutes-install/import7.png "Select the projects color-picker and SchedJoules-SDK")
-
-Update the Android Support Library for both projects.
-
-![alt text](https://raw.githubusercontent.com/schedjoules/Android-SDK/master/5-minutes-install/import8.png "Update the Android Support Library for both projects")
-
-If you still have error markers, you may have to clean the project.
-
-![alt text](https://raw.githubusercontent.com/schedjoules/Android-SDK/master/5-minutes-install/import9.png "If you still have error markers, you may have to clean the project")
+Run the demo module.
 
 # Step 2: Create the App Project
 
-The easiest way to create an app is by copying the existing Demo project.
+The easiest way to create an app is by copying the existing Demo module.
 
 # Step 3: Configure the App
 
