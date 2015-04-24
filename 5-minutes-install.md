@@ -52,9 +52,19 @@ Run the demo module.
 
 ![alt text](https://raw.githubusercontent.com/TobiasRe/Android-SDK/master/5-minutes-install/as-import5.png "Run the demo module.")
 
-# Step 2: Create your custom App Project
+# Step 2: Create your custom App
 
-The easiest way to create an app is by copying the existing Demo module folder:
+In Android Studio create a new module: `File -> New Module`
+
+Choose a module name for your custom app and select a matching template.
+
+From the demo app copy following files to your module:
+*authenticator.xml
+*syncadapter.xml
+*schedjoules_constants.xml
+*schedjoules_sdk.xml
+*SecretProvider.java
+
 
 
 # Step 3: Configure your App
