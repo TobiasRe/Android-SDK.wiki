@@ -59,11 +59,11 @@ In Android Studio create a new module: `File -> New Module`
 Choose a module name for your custom app and select a matching template.
 
 From the demo app copy following files to your module:
-*authenticator.xml
-*syncadapter.xml
-*schedjoules_constants.xml
-*schedjoules_sdk.xml
-*SecretProvider.java
+* authenticator.xml
+* syncadapter.xml
+* schedjoules_constants.xml
+* schedjoules_sdk.xml
+* SecretProvider.java
 
 
 
