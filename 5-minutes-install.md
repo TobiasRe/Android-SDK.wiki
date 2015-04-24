@@ -64,6 +64,9 @@ From the demo app copy following files to your module:
 * schedjoules_constants.xml
 * schedjoules_sdk.xml
 * SecretProvider.java
+* AndroidManifest.xml and update the package name in the manifest
+
+
 
 
 
